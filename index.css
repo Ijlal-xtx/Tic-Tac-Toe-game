@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  min-height: 100vh;
+  background-color: rgb(24, 24, 24);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.main-container {
+  background-color: white;
+  width: 400px;
+  height: 400px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+}
+.box {
+  width: 133.33px;
+  height: 133.33px;
+  background-color: wheat;
+  border: 2px solid black;
+  font-size: 4rem;
+  padding: 1.4rem;
+  text-align: center;
+}
+.feedback {
+  background-color: white;
+  font-size: 3rem;
+   width: 70%;
+  height: 70px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.restart-btn{
+font-size: 1.5rem;
+padding: 1rem;
+}
